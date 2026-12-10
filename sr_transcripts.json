@@ -1,6 +1,89 @@
 {
-  "updated": "2026-12-10T01:00:04.590861+01:00",
+  "updated": "2026-12-10T01:46:36.338223+01:00",
   "episodes": [
+    {
+      "source": "Ekot",
+      "title": "Ekot 22:00",
+      "date": "2026-12-09T22:00:00+01:00",
+      "link": "https://www.sverigesradio.se/avsnitt/2896025",
+      "audio": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_2200/2026/12/ekot_2200_20261209_2200_128.mp3",
+      "transcribed": true,
+      "segments_count": 109,
+      "excerpts": [
+        {
+          "start": 81,
+          "text": "I elområde 3 där Stockholm har gjort det borliggare betalar en villäger i stället om kring två ett sånt två under aprioner för novenbremånad i elskatt omoms."
+        },
+        {
+          "start": 89,
+          "text": "Men för novenbremån har regeringens hög kostnadsskydd för el aktiverats."
+        },
+        {
+          "start": 94,
+          "text": "Men den som man vill ha en fortligboka från staten kommer vara lägre än vad man betalar att in elskatt omoms."
+        },
+        {
+          "start": 148,
+          "text": "Skriver energi myndigheten i ett pres med delande."
+        },
+        {
+          "start": 151,
+          "text": "Efter många turgår det så röstade riksdagen i dag genom Sveriges budget."
+        },
+        {
+          "start": 158,
+          "text": "Inri sista var det oklart om alla sämter partister skulle rösta för."
+        },
+        {
+          "start": 164,
+          "text": "Alla ser leda möter som närvarade földe partilingen."
+        },
+        {
+          "start": 168,
+          "text": "Det här är praktiken en slags nålbudget."
+        },
+        {
+          "start": 171,
+          "text": "En slags vänt oss sebudget med extremt få med akut och ändringar."
+        },
+        {
+          "start": 176,
+          "text": "Så tyckte jag att det var inga problem att rösta grönt."
+        },
+        {
+          "start": 179,
+          "text": "Det är vänktam på en riktigt politisk budget som kommer förhandlas."
+        },
+        {
+          "start": 183,
+          "text": "Och säkert läggas fram i början på nästa år."
+        },
+        {
+          "start": 185,
+          "text": "Den budget som ristan nu sagt jag till en så kade övergångsbödet i grova dragan för länning av året spödet med vissa till läg."
+        },
+        {
+          "start": 194,
+          "text": "Till exempel ett del stöd, pengar till siss, statens histutskonstyrelse och subversioneringar och jordbrukstiscell."
+        },
+        {
+          "start": 202,
+          "text": "Tidigare i dag under riksansbödet är det batt riktad oppositionen kritik mot regeringen för utublina satsningar."
+        },
+        {
+          "start": 208,
+          "text": "Så sjolder man kratanas ekonomisk politiska talersperson, Mikael Dambary."
+        },
+        {
+          "start": 213,
+          "text": "Man kommer till överens med bud, det som innebär det faktiskt och högre hjälpris."
+        },
+        {
+          "start": 217,
+          "text": "Besparningar i skolan och sjukvården."
+        }
+      ]
+    },
     {
       "source": "P1 Morgon",
       "title": "Dagens budgetomröstning, debatt om elpriserna och allt du behöver veta om lutfisk",
@@ -169,7 +252,6 @@
     }
   ],
   "warnings": [
-    "Ekot: URLError: <urlopen error [Errno 104] Connection reset by peer>",
     "P4 Östergötland: inga tillgängliga färska ljudavsnitt"
   ]
 }
